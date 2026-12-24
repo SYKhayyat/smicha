@@ -1,0 +1,266 @@
+#+TITLE: עץ היסודות — כל משנה תורה
+#+LANGUAGE: he
+#+STARTUP: overview
+#+OPTIONS: toc:3 num:nil
+
+העץ יורד מן היסוד אל המקרה. כל עלה מפנה אל ההלכה במשנה תורה (ה-slug), וכל
+ענף הוא יסוד שיש לו סברא משלו. יסודות שמספרם Y-nn הם אלה שכבר עומדים
+ב-yesodos/: השאר מוצעים.
+
+* א. יסודות האמונה והמצוות
+
+** יסוד מציאות ה' ואחדותו
+- foundations-of-the-torah
+** יסוד תורה מן השמים
+- תורה שבכתב · תורה שבעל פה
+  - transmission-of-the-oral-law
+  - foundations-of-the-torah
+** יסוד מנין המצוות
+- עשה · לא תעשה · שורש החיוב והעונש
+  - positive-mitzvot
+  - negative-mitzvot
+  - overview-of-mishneh-torah-contents
+** יסוד המידות
+- ההליכות · אהבת ה' · יראתו · כיבוד אב ואם
+  - human-dispositions
+** יסוד לימוד התורה
+- חובת הלימוד · כבוד תלמידי חכמים
+  - torah-study
+** יסוד איסור עבודה זרה
+- העיקר · עבודתה · חוקות הגויים
+  - foreign-worship-and-customs-of-the-nations
+** יסוד התשובה
+- החרטה · הוידוי · הבחירה
+  - repentance
+
+* ב. יסודות הברירה — ספק, רוב, חזקה
+
+** Y-02 ספק · רוב · קבוע · חזקה · ספק ספיקא
+*** ספק
+- ספק דאורייתא · ספק דרבנן · ספק ספיקא
+*** רוב
+- רובא דאיתא קמן · רובא דליתא קמן · רוב בממון
+*** חזקה
+- חזקת קמא · חזקת הגוף · חזקה מסברא
+*** קבוע
+- כל קבוע כמחצה על מחצה · כל דפריש מרובא פריש
+** יסוד טוען ונטען — הדין יושב על הברירה
+- plaintiff-and-defendant
+
+* ג. יסודות האיסור והביטול
+
+** Y-04 כללי האיסורים
+*** שיעורים
+- כזית · כדי אכילת פרס · חצי שיעור
+*** דרך אכילה ודרך הנאה
+*** איסורי הנאה
+*** אין איסור חל על איסור
+- כולל · מוסיף · בת אחת · חמור
+*** נותן טעם לפגם
+*** זה וזה גורם · דבר המעמיד
+** Y-03 יסודי הביטול
+*** מין במינו — בטל ברוב
+*** מין בשאינו מינו — בשישים
+*** במה משערים · לח בלח · יבש ביבש
+** Y-01 דבר חשוב אינו בטל
+*** בריה
+*** חתיכה הראויה להתכבד
+*** דבר שבמנין
+*** דבר שיש לו מתירין
+*** דבר המעמיד
+** Y-06 טעם כעיקר
+** Y-07 חתיכה נעשית נבילה
+** Y-08 יבש ביבש וחוזר וניעור
+** Y-09 אין מבטלין איסור לכתחילה
+** יסוד איסורי המאכל — המקרה של כל העץ הזה
+- forbidden-foods
+
+* ד. יסודות הזמן
+
+** יסוד קדושת השבת
+*** Y-05 מלאכת מחשבת — ל"ט אבות ותולדות
+*** פסיק רישא · מתעסק · מקלקל · אצל"ג
+*** מוקצה · שבותים · אמירה לנכרי
+- sabbath
+*** עירובין — מחיצות · תחומין · עירובי חצרות
+- eruvin
+** יסוד קדושת המועד
+*** יום טוב — אוכל נפש · מתוך
+- rest-on-a-holiday
+*** עשרה בתשרי — העינוי
+- rest-on-the-tenth-of-tishrei
+*** חגים ומצוות היום
+- paschal-offering · festival-offering
+** יסוד חמץ ומצה
+- leavened-and-unleavened-bread
+** יסוד התענית
+- fasts
+** יסוד הלוח והזמנים
+- sanctification-of-the-new-month
+** יסוד פרסומי ניסא
+- scroll-of-esther-and-hanukkah
+** יסוד שקלים
+- sheqel-dues
+
+* ה. יסודות העבודה והגוף
+
+** יסוד קבלת עול מלכות שמים
+- reading-the-shema
+** יסוד התפילה
+- prayer-and-the-priestly-blessing
+- the-order-of-prayer
+** יסוד הברכה
+- blessings
+** יסוד המילה
+- circumcision
+** יסוד הזכרון במצוות
+- fringes
+
+* ו. יסודות הקדושה
+
+** יסוד איסורי ביאה
+- forbidden-intercourse
+** יסוד השחיטה
+- ritual-slaughter
+
+* ז. יסודות המשפחה
+
+** יסוד הקידושין
+- marriage
+** יסוד הכריתות
+- divorce
+** יסוד היבום והחליצה
+- levirate-marriage-and-release
+** יסוד נערה בתולה
+- virgin-maiden
+** יסוד קנוי וקנאה
+- woman-suspected-of-infidelity
+
+* ח. יסודות הנדר והשבועה
+
+** יסוד הנדר
+- vows
+** יסוד השבועה
+- oaths
+** יסוד הנזירות
+- nazariteship
+** יסוד ערכין וחרמין
+- appraisals-and-devoted-property
+
+* ט. יסודות הארץ
+
+** יסוד תרומה
+- heave-offerings
+** יסוד המעשר
+- tithes
+** יסוד מעשר שני ונטע רבעי
+- second-tithes-and-fourth-years-fruit
+** יסוד מתנות כהונה
+- first-fruits-and-other-gifts-to-priests-outside-the-sanctuary
+** יסוד מתנות עניים
+- gifts-to-the-poor
+** יסוד קדושת השביעית
+- sabbatical-year-and-the-jubilee
+** יסוד הכלאים
+- diverse-species
+
+* י. יסודות המקדש והקרבנות
+
+** יסוד בית הבחירה
+- the-chosen-temple
+** יסוד הכלים והעבודה
+- vessels-of-the-sanctuary-and-those-who-serve-therein
+** יסוד קדושת הכניסה
+- admission-into-the-sanctuary
+** יסוד איסורי המזבח
+- things-forbidden-on-the-altar
+** יסוד מעשה הקרבן
+- sacrificial-procedure
+** יסוד סדר העבודה
+- daily-offerings-and-additional-offerings
+** יסוד פסולי הקדשים
+- sacrifices-rendered-unfit
+** יסוד עבודת יום הכיפורים
+- service-on-the-day-of-atonement
+** יסוד מעילה
+- trespass
+** יסוד קרבן הפסח
+- paschal-offering
+** יסוד שלמי שמחה
+- festival-offering
+** יסוד קדושת הבכור
+- firstlings
+** יסוד קרבן השגגה
+- offerings-for-unintentional-transgressions
+** יסוד מחוסרי כפרה
+- offerings-for-those-with-incomplete-atonement
+** יסוד התמורה
+- substitution
+
+* יא. יסודות הטהרה
+
+** יסוד אבות הטומאות
+- other-sources-of-defilement
+** יסוד טומאת מת
+- defilement-by-a-corpse
+** יסוד הצרעת
+- defilement-by-leprosy
+** יסוד הכשר לטומאה
+- defilement-of-foods
+** יסוד מדרס
+- those-who-defile-bed-or-seat
+** יסוד טומאת הכלים
+- vessels
+** יסוד הטבילה
+- immersion-pools
+** יסוד אפר הפרה
+- red-heifer
+
+* יב. יסודות הממון והמשפט
+
+** יסוד הקנין
+- sales
+*** דרכי הקנין · המעברות · החזקות
+** יסוד הזכייה
+- ownerless-property-and-gifts
+** יסוד השליחות
+- agents-and-partners
+** יסוד השכנים
+- neighbors
+** יסוד העבדות
+- slaves
+** יסוד המלווה
+- creditor-and-debtor
+*** הלוואה · ריבית · גבייה
+** יסוד הטענות
+- plaintiff-and-defendant
+** יסוד השכירות
+- hiring
+** יסוד השומרים
+- borrowing-and-deposit
+** יסוד הירושה
+- inheritances
+** יסוד הנזיקין
+- damages-to-property
+*** אדם · ממונו · בורו
+** יסוד הגניבה
+- theft
+** יסוד הגזילה והאבידה
+- robbery-and-lost-property
+** יסוד החבלה
+- one-who-injures-a-person-or-property
+** יסוד שמירת הנפש
+- murderer-and-the-preservation-of-life
+
+* יג. יסודות החברה והשלטון
+
+** יסוד הדיינים
+- the-sanhedrin-and-the-penalties-within-their-jurisdiction
+** יסוד העדות
+- testimony
+** יסוד המורא
+- rebels
+** יסוד המלכות
+- kings-and-wars
+** יסוד האבלות
+- mourning
