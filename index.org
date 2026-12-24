@@ -55,11 +55,14 @@
 * יסודות — העוגן
 
 - [[file:yesodos/01-chashuv-eino-batel.org][יסוד — דבר חשוב אינו בטל: בריה, חתיכה הראויה, שבמנין, יש לו מתירין]]
+- [[file:yesodos/02-safek-rov-kavua.org][יסוד — ספק, רוב, קבוע, חזקה, וספק ספיקא]]
+- [[file:yesodos/03-yesodei-bitul.org][יסוד — יסודי הביטול: רוב, שישים, מין במינו]]
+- [[file:yesodos/04-yesodei-issurim.org][יסוד — כללי האיסורים: שיעורים, דרך הנאה, נותן טעם לפגם]]
+- [[file:yesodos/05-mleches-machshava.org][יסוד — מלאכת מחשבת, פסיק רישא, גרמא, ומלאכה שאינה צריכה לגופה]]
 
 * חלק א — איסור והיתר
 
 ** יסודות
-- [[file:issur-veheter/01-yesodos-issurim.org][01 — יסודות האיסורים: שיעורים, דרך הנאה, נטל"פ, ספק]]
 - [[file:issur-veheter/02-blios-vekelim.org][02 — בליעות, כלים, הגעלה וליבון]]
 - [[file:issur-veheter/03-melichah.org][03 — דם ומליחה]]
 - [[file:issur-veheter/04-bishul-akum.org][04 — בישולי עכו"ם, פת עכו"ם, וחלב עכו"ם]]
@@ -78,16 +81,13 @@
 - [[file:basar-bechalav/07-dag-im-basar.org][07 — דג עם בשר וכללי הסכנה]] ← *חדש*
 
 ** תערובות
-- [[file:taaroves/01-yesodei-bitul.org][01 — יסודי הביטול: רוב, שישים, מין במינו]]
 - [[file:taaroves/02-taam-keikar.org][02 — טעם כעיקר]]
 - [[file:taaroves/03-chanan.org][03 — חתיכה נעשית נבילה]]
 - [[file:taaroves/05-yavesh-vechozer-veniur.org][05 — יבש ביבש, חוזר וניעור]]
-- [[file:taaroves/06-safek-rov-kavua.org][06 — ספק, רוב, קבוע, וספק ספיקא]]
 - [[file:taaroves/07-bitul-lechatchilah.org][07 — אין מבטלין איסור לכתחילה]]
 
 * חלק ב — הלכות שבת
 
-- [[file:shabbos/00-yesodos.org][00 — יסודות: מלאכת מחשבת, פסיק רישא, גרמא, ומלמ"צ]] ← *להתחיל כאן*
 - [[file:shabbos/01-hotzaah.org][01 — הוצאה ורשויות]]
 - [[file:shabbos/02-eruvin-techumin.org][02 — עירובין, מחיצות, ותחומין]]
 - [[file:shabbos/03-sidura-depas.org][03 — זורע, חורש, קוצר, מעמר, דש, זורה]]
@@ -224,8 +224,7 @@
 
 ** שלב א — התשתית
 אין להתחיל בשום סוגיא מעשית קודם שנשלטו שני קבצים:
-1. [[file:taaroves/06-safek-rov-kavua.org][תערובות 06 — ספק, רוב, קבוע]] — תשתית כל ההוראה.
-2. [[file:shabbos/00-yesodos.org][שבת 00 — מלאכת מחשבת]] — תשתית כל הלכות שבת.
+1. [[file:yesodos/02-safek-rov-kavua.org][יסוד — ספק, רוב, קבוע]] — תשתית כל ההוראה.
 
 ** שלב ב — יורה דעה הקלאסי
 יסודות → בשר בחלב → תערובות → מליחה → תולעים → שחיטה וטריפות.
