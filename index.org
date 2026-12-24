@@ -166,7 +166,7 @@
 - [[file:even-haezer/02-yichud-tzniyus.org][02 — ייחוד, צניעות, והרחקות]]
 - [[file:even-haezer/03-gittin.org][03 — גיטין, עגונות, ויוחסין]]
 - [[file:even-haezer/04-yibbum-chalitzah.org][04 — יבום וחליצה: זיקה, מאמר, וסדר העריות בנפילה]]
-- [[file:even-haezer/05-tenaim-venisuin.org][05 — אירוסין ונשואין לעומק: עדים, סבלונות, חופה, ברכת חתנים]] ← *חדש* ← *חדש*
+- [[file:even-haezer/05-tenaim-venisuin.org][05 — אירוסין ונשואין לעומק: עדים, סבלונות, חופה, ברכת חתנים]] ← *חדש*
 
 * חלק י — תלמוד תורה ופסק הלכה
 
@@ -182,14 +182,14 @@
 - [[file:zeraim/05-maaser-sheni.org][05 — מעשר שני: ראשי שנים וקדושתו]]
 - [[file:zeraim/06-kilayim-umatnos-kehuna.org][06 — כלאים וכ"ד מתנות כהונה]]
 - [[file:zeraim/07-bechoros-ubikurim.org][07 — בכורות וביכורים]]
-- [[file:kodshim/02-beis-habechira.org][02 — בית הבחירה: מקומותיו והבחירה העולמית]]
-- [[file:kodshim/03-korban-pesach.org][03 — קרבן פסח: היסודות]]
-- [[file:taharos/02-negaim.org][02 — נגעים: מראות הצרעת]]
-- [[file:taharos/03-parah-adumah.org][03 — פרה אדומה: כשרותה]] ← *חדש*
 
 * חלק יב — קדשים וטהרות (מחוץ לשו"ע)
 
 - [[file:kodshim/01-yesodei-hakorbanos.org][01 — יסודי הקרבנות: מינין, סוגים, וכללי חטאת]]
+- [[file:kodshim/02-beis-habechira.org][02 — בית הבחירה: מקומותיו והבחירה העולמית]]
+- [[file:kodshim/03-korban-pesach.org][03 — קרבן פסח: היסודות]]
+- [[file:taharos/02-negaim.org][02 — נגעים: מראות הצרעת]]
+- [[file:taharos/03-parah-adumah.org][03 — פרה אדומה: כשרותה]] ← *חדש*
 - [[file:taharos/01-yesodei-hatuma.org][01 — יסודי הטומאה: מת, אוכלין, ואבות הטומאה]] ← *חדש*
 
 * חלק ק — מפתח עבודה
