@@ -1,4 +1,4 @@
-#+TITLE: תערובות — דברים שאינם בטלים
+#+TITLE: יסוד — דבר חשוב אינו בטל
 #+LANGUAGE: he
 #+STARTUP: overview
 #+OPTIONS: toc:3 num:nil

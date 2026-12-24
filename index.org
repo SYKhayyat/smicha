@@ -52,6 +52,10 @@
 2. *חנ"ן וחוזר וניעור* — הרמ"א מחמיר בשניהם, ומרן מקיל. וזה משפיע
    על כל הלכות תערובות ופסח.
 
+* יסודות — העוגן
+
+- [[file:yesodos/01-chashuv-eino-batel.org][יסוד — דבר חשוב אינו בטל: בריה, חתיכה הראויה, שבמנין, יש לו מתירין]]
+
 * חלק א — איסור והיתר
 
 ** יסודות
@@ -77,7 +81,6 @@
 - [[file:taaroves/01-yesodei-bitul.org][01 — יסודי הביטול: רוב, שישים, מין במינו]]
 - [[file:taaroves/02-taam-keikar.org][02 — טעם כעיקר]]
 - [[file:taaroves/03-chanan.org][03 — חתיכה נעשית נבילה]]
-- [[file:taaroves/04-davar-chashuv.org][04 — דברים שאינם בטלים: בריה, חשוב, שבמנין, יש לו מתירין]]
 - [[file:taaroves/05-yavesh-vechozer-veniur.org][05 — יבש ביבש, חוזר וניעור]]
 - [[file:taaroves/06-safek-rov-kavua.org][06 — ספק, רוב, קבוע, וספק ספיקא]]
 - [[file:taaroves/07-bitul-lechatchilah.org][07 — אין מבטלין איסור לכתחילה]]
