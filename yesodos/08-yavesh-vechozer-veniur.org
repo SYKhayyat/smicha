@@ -1,4 +1,4 @@
-#+TITLE: תערובות — יבש ביבש, חוזר וניעור, ומאי דהוה הוה
+#+TITLE: יסוד — יבש ביבש וחוזר וניעור
 #+LANGUAGE: he
 #+STARTUP: overview
 #+OPTIONS: toc:3 num:nil

@@ -1,4 +1,4 @@
-#+TITLE: תערובות — אין מבטלין איסור לכתחילה
+#+TITLE: יסוד — אין מבטלין איסור לכתחילה
 #+LANGUAGE: he
 #+STARTUP: overview
 #+OPTIONS: toc:3 num:nil

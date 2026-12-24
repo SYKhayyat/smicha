@@ -1,4 +1,4 @@
-#+TITLE: תערובות — טעם כעיקר
+#+TITLE: יסוד — טעם כעיקר
 #+LANGUAGE: he
 #+STARTUP: overview
 #+OPTIONS: toc:3 num:nil

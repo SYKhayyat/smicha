@@ -1,4 +1,4 @@
-#+TITLE: תערובות — חתיכה נעשית נבילה
+#+TITLE: יסוד — חתיכה נעשית נבילה
 #+LANGUAGE: he
 #+STARTUP: overview
 #+OPTIONS: toc:3 num:nil

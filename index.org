@@ -59,6 +59,10 @@
 - [[file:yesodos/03-yesodei-bitul.org][יסוד — יסודי הביטול: רוב, שישים, מין במינו]]
 - [[file:yesodos/04-yesodei-issurim.org][יסוד — כללי האיסורים: שיעורים, דרך הנאה, נותן טעם לפגם]]
 - [[file:yesodos/05-mleches-machshava.org][יסוד — מלאכת מחשבת, פסיק רישא, גרמא, ומלאכה שאינה צריכה לגופה]]
+- [[file:yesodos/06-taam-keikar.org][יסוד — טעם כעיקר]]
+- [[file:yesodos/07-chanan.org][יסוד — חתיכה נעשית נבילה]]
+- [[file:yesodos/08-yavesh-vechozer-veniur.org][יסוד — יבש ביבש וחוזר וניעור]]
+- [[file:yesodos/09-bitul-lechatchilah.org][יסוד — אין מבטלין איסור לכתחילה]]
 
 * חלק א — איסור והיתר
 
@@ -80,11 +84,6 @@
 - [[file:basar-bechalav/06-kelim-vehafradah.org][06 — כלים, הפרדה, ותערובת בשר בחלב]]
 - [[file:basar-bechalav/07-dag-im-basar.org][07 — דג עם בשר וכללי הסכנה]] ← *חדש*
 
-** תערובות
-- [[file:taaroves/02-taam-keikar.org][02 — טעם כעיקר]]
-- [[file:taaroves/03-chanan.org][03 — חתיכה נעשית נבילה]]
-- [[file:taaroves/05-yavesh-vechozer-veniur.org][05 — יבש ביבש, חוזר וניעור]]
-- [[file:taaroves/07-bitul-lechatchilah.org][07 — אין מבטלין איסור לכתחילה]]
 
 * חלק ב — הלכות שבת
 
