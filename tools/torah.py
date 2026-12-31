@@ -26,6 +26,22 @@ def norm(s):
     return ' '.join(re.sub(r'[^\u05d0-\u05ea ]+', ' ', s.replace('־', ' ')).split())
 
 
+def stem(w):
+    """A word without its prefixes, so that ושהצמר and צמר match."""
+    return re.sub(r'^[ושהלבכמ]{1,3}(?=..)', '', w)
+
+
+def dropped(part, entries, run=5):
+    """Phrases of a basic part that none of its entries carries."""
+    have = {stem(w) for e in entries for k in ('title', 'says', 'reason') for w in norm(str(e.get(k, ''))).split()}
+    out, cur = [], []
+    for w in part.split() + [None]:
+        if w is not None and stem(w) not in have: cur.append(w); continue
+        if len(cur) >= run: out.append(' '.join(cur))
+        cur = []
+    return out
+
+
 def rows(path):
     out = []
     if os.path.exists(path):
@@ -102,6 +118,8 @@ def check(task):
         body, at = norm(segs[ref]), 0
         parts = m.get('parts') or []
         if not parts: say('no parts')
+        cites = [norm(c) for c in re.findall(r'\(([^)]*)\)', segs[ref])]
+        spans = []  # (part number, where it starts, its entries), to look for dropped phrases
         stated = {}  # entry -> the parts of this halachah that state it
         for k, p in enumerate(parts, 1):
             if p.get('status') == 'basic':
@@ -112,6 +130,7 @@ def check(task):
             if pos < 0 or (k == 1 and pos != 0): say(f'part {k}: "starts" must be the exact opening words of the part, in order; part 1 opens the halachah')
             else: at = pos
             es, how, st = p.get('entries') or [], str(p.get('how', '')), p.get('status')
+            spans.append((k, at, st, es))
             for x in es:
                 if x not in every: say(f'part {k}: unknown entry {x}')
                 used.add(x)
@@ -127,6 +146,16 @@ def check(task):
             elif st == 'unresolved':
                 if len(how.split()) < 5: say(f'part {k}: "how" must say what is missing')
             else: say(f'part {k}: status must be basic, derived or unresolved')
+        for (k, start, st, _), nxt in zip(spans, spans[1:] + [(0, len(body), '', [])]):
+            piece = body[start:nxt[1]]
+            for words, voice in ((r'יש מי ש(?:הורה|מורה|אומר|אמר|מפרש|מתיר|מוסיף|אינו מדקדק|דקדק)|יש אומרים|יש מורים|יש מפרשים', 'yesh-omrim'), (r'יראה לי', 'yireh-li')):
+                if st != 'unresolved' and re.search(words, piece) and not any(
+                        every[x].get('voice') == voice for *_, es in spans for x in es if x in every):
+                    say(f'part {k}: he brings an opinion here ({re.search(words, piece)[0]}) but no entry has voice {voice}; give that opinion its own entry')
+            if st != 'basic': continue
+            for c in cites: piece = piece.replace(c, ' ')
+            for d_ in dropped(piece, [every[x] for *_, es in spans for x in es if x in every]):
+                say(f'part {k}: no entry carries "{d_}"; state it in an entry (its "says" or "reason"), or make it its own part, derived or unresolved')
     miss = [r for r in segs if r not in seen]
     if miss: bad.append(f'{len(miss)} halachos not mapped: {" ".join(miss[:15])}')
     need = {n for e in mine if isinstance(e.get('needs'), list) for n in e['needs']}
