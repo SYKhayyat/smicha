@@ -102,6 +102,10 @@ def check(task):
         body, at = norm(segs[ref]), 0
         parts = m.get('parts') or []
         if not parts: say('no parts')
+        stated = {}  # entry -> the parts of this halachah that state it
+        for k, p in enumerate(parts, 1):
+            if p.get('status') == 'basic':
+                for x in p.get('entries') or []: stated.setdefault(x, set()).add(k)
         for k, p in enumerate(parts, 1):
             s = norm(str(p.get('starts', '')))
             pos = body.find(s, at + (k > 1)) if s else -1
@@ -116,7 +120,9 @@ def check(task):
                 if not any(ref in f for f in sources): say(f'part {k}: basic, but none of its entries has {ref} in "from"')
             elif st == 'derived':
                 if not es: say(f'part {k}: derived from nothing')
-                if any(f == [ref] for f in sources): say(f'part {k}: derived from an entry whose only source is this halachah; that is basic')
+                for x in es:
+                    if x in every and every[x].get('from') == [ref] and not stated.get(x):
+                        say(f'part {k}: derived from {x}, which only this halachah states, but no part here states it (basic)')
                 if len(how.split()) < 5: say(f'part {k}: "how" must show the steps')
             elif st == 'unresolved':
                 if len(how.split()) < 5: say(f'part {k}: "how" must say what is missing')
