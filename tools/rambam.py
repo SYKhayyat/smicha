@@ -29,8 +29,9 @@ def main() -> int:
 
     rows = []
     books: dict[str, dict[str, int]] = {}
-    for work in sorted(os.listdir(root)):
-        wdir = os.path.join(root, work)
+    # Two works are nested a level deeper (tefillin/…, shofar/…), so walk.
+    for wdir in sorted(d for d, _, _ in os.walk(root)):
+        work = os.path.relpath(wdir, root)
         wj = os.path.join(wdir, 'work.json')
         seg = os.path.join(wdir, 'segments.jsonl')
         if not os.path.isfile(wj) or not os.path.isfile(seg):
@@ -44,11 +45,8 @@ def main() -> int:
                 sid = s.get('id', '')
                 rest = sid[len('girsa:mishneh-torah/'):] if sid.startswith(
                     'girsa:mishneh-torah/') else sid
-                parts = rest.split('/')
-                w = parts[0] if parts else work
-                tail = parts[1] if len(parts) > 1 else ''
-                addr, _, piece = tail.partition('#')
-                rows.append((sid, book, w, addr, piece))
+                addr, _, piece = rest.rpartition('/')[2].partition('#')
+                rows.append((sid, book, work, addr, piece))
                 n += 1
         b = books.setdefault(book, {'works': 0, 'segments': 0})
         b['works'] += 1
