@@ -74,7 +74,7 @@ def check(task):
         ids.add(i)
         if set(e) - FIELDS: say(f'unknown fields {sorted(set(e) - FIELDS)}')
         if len(norm(str(e.get('title', '')))) < 2: say('needs a Hebrew title')
-        if not 3 <= len(norm(str(e.get('says', ''))).split()) <= 70: say('"says" must be 3 to 70 Hebrew words; split a longer idea')
+        if not 3 <= len(norm(str(e.get('says', ''))).split()) <= 40: say('"says" must be 3 to 40 Hebrew words; a longer one holds several ideas: split it into one entry each')
         if not isinstance(e.get('from'), list) or not isinstance(e.get('needs'), list): say('"from" and "needs" must be lists'); continue
         if e.get('voice') not in ('rambam', 'yireh-li', 'yesh-omrim'): say('voice must be rambam, yireh-li or yesh-omrim')
         if branch in DO and e.get('mark') not in ('chiyuv', 'issur', 'praised'): say('a din needs mark chiyuv, issur or praised')
