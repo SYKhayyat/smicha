@@ -63,7 +63,7 @@ because the Rambam keeps a subject together and we split it.
 - **Damaging:** adam, shor, bor, eish — `damages-to-property`, `one-who-injures-a-person-or-property`
 - **Taking:** what is geneivah, what is gezeilah — `theft`, `robbery-and-lost-property`
 - **Killing:** what counts as murder — `murderer-and-the-preservation-of-life`
-- **Fulfilling a mitzvah:** what is tefillah, a brachah, krias shema, milah, teshuvah — `prayer-and-the-priestly-blessing`, `blessings`, `reading-the-shema`, `circumcision`, `repentance`
+- **Fulfilling a mitzvah** (including its order, and what invalidates it): what is tefillah, a brachah, krias shema, milah, teshuvah — `prayer-and-the-priestly-blessing`, `blessings`, `reading-the-shema`, `circumcision`, `repentance`
 
 ## 6. Times
 - Day, night, bein hashmashos; the daily zmanim — `sabbath`, `reading-the-shema`, `prayer-and-the-priestly-blessing`
@@ -110,6 +110,16 @@ because the Rambam keeps a subject together and we split it.
 - **Money:** nezek, kefel, arba'ah vachamishah, knas, chomesh — `damages-to-property`, `one-who-injures-a-person-or-property`, `theft`, `robbery-and-lost-property`, `virgin-maiden`, `trespass`
 - **Standing:** rasha, pasul le'eidus, zaken mamre, a wife forbidden to her husband — `testimony`, `rebels`, `woman-suspected-of-infidelity`
 - **On the object:** what becomes forbidden because of what was done with it — `sabbath`, `leavened-and-unleavened-bread`
+
+## 13. Klalim: what happens when dinim meet
+A klal is about dinim themselves, not about one subject. It tells nobody what to
+do, so it is a *what*. A rule that belongs to one branch stays in that branch:
+אין אדם לוקה ומשלם is under Repercussions, אין שליח לדבר עבירה under shlichus.
+- **Issur on issur:** אין איסור חל על איסור, and its exceptions (בת אחת, מוסיף, כולל) — `forbidden-intercourse` 17:8 ("כלל גדול הוא בכל אסורים שבתורה"), `forbidden-foods` 14:18
+- **Mitzvah against issur:** עשה דוחה לא תעשה, but not a לא תעשה ועשה — `nazariteship` 7:15, `levirate-marriage-and-release` 6:10-11, `ritual-slaughter` 13:19
+- **Mitzvah against mitzvah:** העוסק במצוה פטור מן המצוה — `marriage` 15:2; תדיר comes first — `daily-offerings-and-additional-offerings` 9:2
+- **Mitzvah through an issur:** מצוה הבאה בעבירה — `things-forbidden-on-the-altar` 5:9
+- **Danger to life against the mitzvos** — `sabbath` 2:1, `foundations-of-the-torah`
 
 ---
 
@@ -173,15 +183,18 @@ Each branch holds only chiyuvim and issurim. The definitions are in box I.
 
 ---
 
+# Decided
+
+- **The order of a mitzvah** (tefillah, the avodah) is a *what*: box I says what a
+  valid one is, and box II says only to do it. A step that is required but does
+  not invalidate is its own din.
+- **אין איסור חל על איסור** is a klal (I.13).
+
 # Places where the outline is unsure
 
 1. **Kedushah and tumah** are kept as whole subjects, though they apply to people,
    objects and places alike.
-2. **אין איסור חל על איסור:** is it about what the object *is*, or about how many
-   times one is *liable*? It is left unplaced.
-3. **Shiurim split.** The size is a measure (I.10); needing that size to be liable
+2. **Shiurim split.** The size is a measure (I.10); needing that size to be liable
    is a repercussion (I.12); chatzi shiur being forbidden anyway is a din.
-4. **Mitzvah procedures** (the order of tefillah, the avodah): is the order part of
-   what the act *is*, or part of what one must *do*?
-5. **Bitul** is placed under objects: what a mixture is. Not being mevatel on
+3. **Bitul** is placed under objects: what a mixture is. Not being mevatel on
    purpose is a din.

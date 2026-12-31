@@ -14,6 +14,7 @@ The outline built on this is `OUTLINE.md`.
 | **מה הוא: what is** | **Things as they are**: people, relationships, objects, acts, times, places, kedushah, tumah |
 | | **Hachra'os**: what we treat as so when we do not know |
 | | **Repercussions**: what prompts them, and what the person or thing becomes (includes paying) |
+| | **Klalim**: what happens when dinim meet (אין איסור חל על איסור, עשה דוחה לא תעשה) |
 | **מה עושים: what we do** | **Chiyuvim** and **issurim** |
 
 **The test:** does the sentence tell someone to do something, or not to? Then it
