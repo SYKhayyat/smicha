@@ -31,6 +31,10 @@ def stem(w):
     return re.sub(r'^[ושהלבכמ]{1,3}(?=..)', '', w)
 
 
+# Openings that only make sense after the sentence before them. (A mourner is written האבל.)
+LEANS = re.compile(r'(?:ו?למה|וכן|ו?במה דברים אמורים|וכשם|ו?לפיכך|ו?מפני ש\S*|ואם|ו?אבל|והוא ש\S*|ו?חוץ מ\S*|ו?כיצד|הואיל|ואף על פי)(?= |$)')
+
+
 def dropped(part, entries, run=5):
     """Phrases of a basic part that none of its entries carries."""
     have = {stem(w) for e in entries for k in ('title', 'says', 'reason') for w in norm(str(e.get(k, ''))).split()}
@@ -91,6 +95,8 @@ def check(task):
         if set(e) - FIELDS: say(f'unknown fields {sorted(set(e) - FIELDS)}')
         if len(norm(str(e.get('title', '')))) < 2: say('needs a Hebrew title')
         if not 3 <= len(norm(str(e.get('says', ''))).split()) <= 40: say('"says" must be 3 to 40 Hebrew words; a longer one holds several ideas: split it into one entry each')
+        lean = LEANS.match(norm(str(e.get('says', ''))))
+        if lean: say(f'"says" opens with "{lean[0].strip()}", so it leans on another sentence. Name its subject so that it can be understood alone; if it is only a case or the other side of another entry, drop it and derive that part')
         if not isinstance(e.get('from'), list) or not isinstance(e.get('needs'), list): say('"from" and "needs" must be lists'); continue
         if e.get('voice') not in ('rambam', 'yireh-li', 'yesh-omrim'): say('voice must be rambam, yireh-li or yesh-omrim')
         if branch in DO and e.get('mark') not in ('chiyuv', 'issur', 'praised'): say('a din needs mark chiyuv, issur or praised')
