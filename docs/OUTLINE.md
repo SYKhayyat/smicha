@@ -1,8 +1,9 @@
 # Outline: kol haTorah kulah, on the Rambam's model
 
 A sketch of the two boxes in `YESOD-NEED.md`. It shows where things go; it does
-not state the halachah. Placements are a first draft from general knowledge and
-have not been checked halachah by halachah.
+not state the halachah. Placements are a first draft from general knowledge.
+Only `forbidden-foods` has been checked halachah by halachah (all 424, mapped in
+`coverage-forbidden-foods.tsv`).
 
 All 88 works appear at least once. Names in `code style` are works of Mishneh Torah. Most works appear in both boxes,
 because the Rambam keeps a subject together and we split it.
@@ -19,6 +20,7 @@ because the Rambam keeps a subject together and we split it.
 
 ## 2. People
 - **By birth:** Yisrael, levi, kohen, mamzer, chalal — `forbidden-intercourse`
+- **Outside Yisrael:** nochri, whether or not he serves avodah zarah; ger toshav; the mitzvos of Bnei Noach — `forbidden-foods` 11:5-8, `kings-and-wars`
 - **By entry:** ger, eved, eved ivri — `forbidden-intercourse`, `slaves`
 - **By age and mind:** katan, na'arah, bogeres, shoteh, cheresh — `marriage`, `virgin-maiden`
 - **By undertaking:** nazir — `nazariteship`
@@ -48,10 +50,9 @@ because the Rambam keeps a subject together and we split it.
 - **Animals:** kosher signs; treifah; neveilah; ever min hachai — `forbidden-foods`, `ritual-slaughter`
 - **Parts:** dam, chelev, gid hanasheh — `forbidden-foods`
 - **Combinations:** basar bechalav; kilayim; sha'atnez — `forbidden-foods`, `diverse-species`
-- **Produce:** orlah, chadash, tevel — `forbidden-foods`, `tithes`
+- **Produce:** orlah, neta revai, chadash, tevel — `forbidden-foods`, `tithes`
 - **Chametz and matzah** — `leavened-and-unleavened-bread`
 - **Avodah zarah:** the object, its accessories, yayin nesech — `foreign-worship-and-customs-of-the-nations`, `forbidden-foods`
-- **Mixtures:** ta'am, bitul, davar chashuv, ChaNaN — `forbidden-foods`, `heave-offerings`
 - **Objects of mitzvah:** tzitzis, tefillin, mezuzah, sefer Torah, a Megillah, a get — `fringes`, `tefillin/mezuzah-and-the-torah-scroll`, `scroll-of-esther-and-hanukkah`, `divorce`
 
 ## 5. Acts
@@ -59,7 +60,7 @@ because the Rambam keeps a subject together and we split it.
 - **Speech that creates:** neder, shevuah, hekdesh, tnai; hafarah and hatarah — `vows`, `oaths`, `appraisals-and-devoted-property`, `marriage`
 - **Melachah:** the 39, toldos, psik reisha — `sabbath`
 - **Shechitah:** what makes it valid — `ritual-slaughter`
-- **Other defined acts:** eating, bi'ah, bishul — `forbidden-foods`, `forbidden-intercourse`
+- **Other defined acts:** eating, benefiting (hana'ah), bi'ah, bishul — `forbidden-foods`, `forbidden-intercourse`
 - **Damaging:** adam, shor, bor, eish — `damages-to-property`, `one-who-injures-a-person-or-property`
 - **Taking:** what is geneivah, what is gezeilah — `theft`, `robbery-and-lost-property`
 - **Killing:** what counts as murder — `murderer-and-the-preservation-of-life`
@@ -99,17 +100,20 @@ because the Rambam keeps a subject together and we split it.
 
 ## 11. Hachra'os: when we do not know
 - **Rules:** safek, rov, kavua, chazakah, sfek sfeika — `forbidden-foods`, `other-sources-of-defilement`
+- **Signs:** simanim, tevias ayin, seals — `forbidden-foods` 1, 3, 8, 13
+- **Trust about issurim:** who is believed; chezkas kashrus; how it is lost and regained — `forbidden-foods` 3, 7, 8, 11
+- **How people behave:** what fear, habit or self-interest lets us assume — `forbidden-foods` 12-13
 - **Evidence:** eidim, hazamah, ed echad, hoda'ah — `testimony`
 - **Claims:** muchzak, migo, shevuah in court — `plaintiff-and-defendant`, `creditor-and-debtor`
 - **Authority:** how beis din decides; when a ruling binds — `the-sanhedrin-and-the-penalties-within-their-jurisdiction`, `rebels`
 
 ## 12. Repercussions
 - **What prompts them:** the violation, with its shiur, awareness, hasra'ah and eidim — `the-sanhedrin-and-the-penalties-within-their-jurisdiction`, `testimony`, `offerings-for-unintentional-transgressions`
-- **On the body:** misas beis din, kares, malkos, galus — `the-sanhedrin-and-the-penalties-within-their-jurisdiction`, `murderer-and-the-preservation-of-life`
+- **On the body:** misas beis din, misah bidei shamayim, kares, malkos, makas mardus, galus — `the-sanhedrin-and-the-penalties-within-their-jurisdiction`, `murderer-and-the-preservation-of-life`
 - **Kapparah:** chatas, asham, oleh veyored, par he'elem davar — `offerings-for-unintentional-transgressions`
 - **Money:** nezek, kefel, arba'ah vachamishah, knas, chomesh — `damages-to-property`, `one-who-injures-a-person-or-property`, `theft`, `robbery-and-lost-property`, `virgin-maiden`, `trespass`
-- **Standing:** rasha, pasul le'eidus, zaken mamre, a wife forbidden to her husband — `testimony`, `rebels`, `woman-suspected-of-infidelity`
-- **On the object:** what becomes forbidden because of what was done with it — `sabbath`, `leavened-and-unleavened-bread`
+- **Standing:** rasha, pasul le'eidus, nidui, removal from a post, zaken mamre, a wife forbidden to her husband — `testimony`, `rebels`, `woman-suspected-of-infidelity`
+- **On the object:** what becomes forbidden because of what was done with it, and to whom; the money received for an issur — `sabbath`, `leavened-and-unleavened-bread`, `forbidden-foods` 13, 15-16
 
 ## 13. Klalim: what happens when dinim meet
 A klal is about dinim themselves, not about one subject. It tells nobody what to
@@ -120,6 +124,21 @@ do, so it is a *what*. A rule that belongs to one branch stays in that branch:
 - **Mitzvah against mitzvah:** העוסק במצוה פטור מן המצוה — `marriage` 15:2; תדיר comes first — `daily-offerings-and-additional-offerings` 9:2
 - **Mitzvah through an issur:** מצוה הבאה בעבירה — `things-forbidden-on-the-altar` 5:9
 - **Danger to life against the mitzvos** — `sabbath` 2:1, `foundations-of-the-torah`
+- **When one must transgress:** the lighter issur first — `forbidden-foods` 14:16-17
+
+## 14. How an issur spreads and stops
+Not under Objects: the result depends on the issur as well as on the thing.
+- **Spreading:** ta'am, absorption into food and keilim, what comes out of a forbidden thing — `forbidden-foods` 3, 9, 15, 17
+- **Bitul:** the shiurim, and what they depend on — `forbidden-foods` 15, `heave-offerings`
+- **What is not batel:** davar chashuv, beryah, ma'amid, davar sheyesh lo matirin — `forbidden-foods` 15-16
+- **Mixed causes:** zeh vezeh gorem — `forbidden-foods` 16
+- **Stopping:** salting and removing; hagalah, libun, washing, waiting; noten ta'am lifgam — `forbidden-foods` 6, 7, 11, 17
+
+## 15. The force of a din
+Safek, bitul, tziruf and repercussions all depend on it.
+- **Level:** aseh, lav, lav haba miklal aseh, halachah leMoshe miSinai, derabbanan, minhag — `forbidden-foods`, `rebels`
+- **Source:** how a pasuk yields a din — `forbidden-foods` 4:8, 8:15, 9:2-3
+- **Gezeirah:** its purpose, which sets its limits — `forbidden-foods` 9, 11, 17
 
 ---
 
@@ -139,8 +158,12 @@ Each branch holds only chiyuvim and issurim. The definitions are in box I.
 - **Don't:** melachah, muktzeh, leaving the techum; chametz — `sabbath`, `eruvin`, `rest-on-a-holiday`, `rest-on-the-tenth-of-tishrei`, `leavened-and-unleavened-bread`
 
 ## 3. Food
+Each issur is named here by its own lav or aseh; box I says only what the thing is.
 - **Do:** shecht, cover the blood, check — `ritual-slaughter`
-- **Don't:** eat, or benefit from, what box I defines as forbidden; be mevatel an issur on purpose — `forbidden-foods`
+- **Do:** know the signs; destroy what must be destroyed; redeem neta revai; toveil keilim — `forbidden-foods` 1, 9, 10, 17
+- **Don't:** eat, and for some also benefit from, each forbidden thing — `forbidden-foods`
+- **Don't:** trade in forbidden food; be mevatel an issur on purpose; eat meat then milk without waiting; bal teshaktzu — `forbidden-foods` 8, 9, 15, 17
+- **Don't:** the gezeiros on a nochri's food, cooking and wine — `forbidden-foods` 11, 17
 
 ## 4. Marriage and family
 - **Do:** marry; give what a husband and wife owe; yibum or chalitzah; honour parents — `marriage`, `levirate-marriage-and-release`, `rebels`
@@ -181,6 +204,9 @@ Each branch holds only chiyuvim and issurim. The definitions are in box I.
 - **Do / Don't:** follow beis din; do not defy it — `rebels`
 - **Do / Don't:** appoint a king; how he acts and wages war — `kings-and-wars`
 
+## 11. Other people's mitzvos
+- **Do / Don't:** train a child, and not feed him an issur; not cause another to stumble — `forbidden-foods` 8, 16, 17
+
 ---
 
 # Decided
@@ -196,5 +222,9 @@ Each branch holds only chiyuvim and issurim. The definitions are in box I.
    objects and places alike.
 2. **Shiurim split.** The size is a measure (I.10); needing that size to be liable
    is a repercussion (I.12); chatzi shiur being forbidden anyway is a din.
-3. **Bitul** is placed under objects: what a mixture is. Not being mevatel on
-   purpose is a din.
+3. **Praiseworthy but not required** (`forbidden-foods` 4:12, 17:7, 17:32) is neither
+   chiyuv nor issur. Default until decided: a third mark inside box II.
+4. **I.14** could instead sit inside Klalim. It is separate for now because it is
+   large and follows matter, not only dinim.
+5. **II.11** could instead be split among the subjects. It is separate for now
+   because it applies to every mitzvah.
