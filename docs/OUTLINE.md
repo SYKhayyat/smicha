@@ -215,6 +215,12 @@ Each issur is named here by its own lav or aseh; box I says only what the thing 
   valid one is, and box II says only to do it. A step that is required but does
   not invalidate is its own din.
 - **אין איסור חל על איסור** is a klal (I.13).
+- **Praiseworthy but not required** (`forbidden-foods` 4:12, 17:32) is a third mark
+  in box II, beside chiyuv and issur.
+- **How an issur spreads and stops** (I.14) is its own branch, not part of Klalim:
+  it follows the physical thing as well as the din.
+- **Other people's mitzvos** (II.11) is one branch, because it applies to every
+  mitzvah.
 
 # Places where the outline is unsure
 
@@ -222,9 +228,3 @@ Each issur is named here by its own lav or aseh; box I says only what the thing 
    objects and places alike.
 2. **Shiurim split.** The size is a measure (I.10); needing that size to be liable
    is a repercussion (I.12); chatzi shiur being forbidden anyway is a din.
-3. **Praiseworthy but not required** (`forbidden-foods` 4:12, 17:7, 17:32) is neither
-   chiyuv nor issur. Default until decided: a third mark inside box II.
-4. **I.14** could instead sit inside Klalim. It is separate for now because it is
-   large and follows matter, not only dinim.
-5. **II.11** could instead be split among the subjects. It is separate for now
-   because it applies to every mitzvah.
